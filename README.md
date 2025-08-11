@@ -1,3 +1,3 @@
-**FOSS CLUB **
+suiiiiiiii
 *Promote foss culture*
 hellogit
